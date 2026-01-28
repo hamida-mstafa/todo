@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1em;
+}
+header{
+    text-align: center;
+    white-space: inherit;
+    margin-bottom: 25px;
+    line-height: 30px;
+    
+}
+.container{
+    height: 100vh;
+    max-width: 400px;
+    margin-right: 10cm;
+    line-height: 30px;
+}
+.container h3{
+    text-decoration: underline ;
+    text-align: center;
+    margin-bottom: 20px;
+}
+form{
+    display: flex;
+    gap: 10px;
+}
+form input{
+    flex: 1;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    text-align: center;
+}
+form button{
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+#task li{
+    margin-bottom: 10px;
+    font-style: italic;
+    font-weight: lighter;
+   color: rgba(100, 30, 50, 75);
+   font-size: large;
+   text-align: center;
+}
+#task li:hover{
+    color: red;
+    font-weight: bold;
+    cursor: pointer;
+}
+#task li:active{
+    text-decoration: line-through;
+    color: grey;
+    font-weight: lighter;
+}
+ #task h4{
+    text-align: center;
+    margin-bottom: 15px;
+    text-decoration: underline;
+ }
+ footer{
+    text-align: center;
+    margin-top: 20px;
+    font-size: small;
+    color: grey;
+ }
